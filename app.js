@@ -56,4 +56,4 @@ choices.forEach((choice)=>{
         console.log("user choice: " + userchoice);
         playGame(userchoice);
     });
-});
+}); 
